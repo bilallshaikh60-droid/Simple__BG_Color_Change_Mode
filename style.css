@@ -1,0 +1,43 @@
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    color:white;
+    border:1px solid black;
+} */
+
+/* 
+html {
+    display: flex;
+} */
+
+#tg-btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: 2px solid #000;
+    border-radius: 0.75rem;
+    box-shadow: 2px 2px 5px #111;
+    font-weight: 600;
+    font-style: italic;
+    background-color: #000;
+    color: #FFF;
+    cursor: pointer;
+}
+
+
+#tg-btn.light {
+    border: 2px solid #fff;
+    border-radius: 0.75rem;
+    box-shadow: 2px 2px 5px #fff;
+    background-color: #fff;
+    color: #111;
+}
+
+
+#tg-btn.dark {
+    border: 2px solid #000;
+    border-radius: 0.75rem;
+    box-shadow: 2px 2px 5px #000;
+    background-color: #000;
+    color: #fff;
+}
